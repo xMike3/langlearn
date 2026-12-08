@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Bases de datos que generan las lecciones (checkpoints, memoria)
+data/
+*.sqlite
+*.sqlite-*
+
+# Carpeta que el asistente del proyecto final crea y modifica
+capstone/workspace/
